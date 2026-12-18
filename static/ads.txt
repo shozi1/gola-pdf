@@ -1,0 +1,3 @@
+# Google AdSense ads.txt file for Gola PDF (https://golapdf.com)
+# When your AdSense account is approved, replace pub-0000000000000000 with your Publisher ID:
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

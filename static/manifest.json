@@ -1,0 +1,61 @@
+{
+  "name": "Gola PDF - Free All-in-One PDF Tools",
+  "short_name": "Gola PDF",
+  "description": "The modern, ultra-fast all-in-one PDF and document powerhouse. Merge, split, compress, convert, sign and edit PDFs 100% free.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#e5322d",
+  "categories": ["utilities", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Merge PDF",
+      "short_name": "Merge",
+      "description": "Combine multiple PDF files into one",
+      "url": "/merge-pdf",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    },
+    {
+      "name": "Compress PDF",
+      "short_name": "Compress",
+      "description": "Reduce PDF file size without quality loss",
+      "url": "/compress-pdf",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    },
+    {
+      "name": "PDF to Word",
+      "short_name": "PDF to Word",
+      "description": "Convert PDF documents to editable DOCX",
+      "url": "/pdf-to-word",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    },
+    {
+      "name": "Sign PDF",
+      "short_name": "Sign",
+      "description": "Digitally sign documents and contracts",
+      "url": "/sign-pdf",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    }
+  ]
+}

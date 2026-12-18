@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="golaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded Base -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#golaGrad)" />
+  <!-- Folded Corner Accent -->
+  <path d="M42 2 L62 22 L42 22 Z" fill="#ffffff" opacity="0.3" />
+  <!-- Document Lines & Symbol -->
+  <circle cx="22" cy="20" r="5" fill="#ffffff" />
+  <rect x="14" y="30" width="36" height="6" rx="3" fill="#ffffff" />
+  <rect x="14" y="40" width="36" height="6" rx="3" fill="#ffffff" />
+  <rect x="14" y="50" width="22" height="6" rx="3" fill="#ffffff" />
+</svg>
